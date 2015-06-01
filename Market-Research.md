@@ -1,5 +1,5 @@
 Звичайно, спроби зробити магазин суто електронного контенту вже були.
-[http://www.apple.com/itunes/](iTunes Store)  
+[iTunes Store](http://www.apple.com/itunes/)  
 суто кажучи, це є ел.магазин що створений для користувачів Apple, тому я не буду його тут розглядати.
 
 [Bookland](http://www.bookland.com/ukr)  
